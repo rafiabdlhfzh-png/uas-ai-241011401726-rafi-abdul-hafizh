@@ -20,8 +20,7 @@ Aplikasi web berbasis **Streamlit** yang menerapkan metode **Forward Chaining** 
 
 ## 1. Tautan Repositori
 
-- **GitHub:** `https://github.com/<username>/sistem-pakar-penyakit-musiman` *(ganti dengan tautan repositori Anda; pastikan visibilitas Public atau dosen sudah diundang)*
-- **Alternatif (ZIP Google Drive):** `https://drive.google.com/<tautan-berkas>` *(atur akses ke "Siapa saja yang memiliki link dapat melihat")*
+- **GitHub:** `(https://rafiabdlhfzh-png.github.io/sistem-pakar-penyakit-musiman/)` 
 
 ## 2. Fitur
 
