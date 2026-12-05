@@ -141,13 +141,16 @@ Akurasi 100% pada S8 tidak mencerminkan performa nyata karena kasus uji dibuat d
 
 ## Sumber dan Atribusi
 
-Pustaka utama
+Sumber data
 
-- Aldisa, R. T. (2022). Penggunaan metode certainty factor pada sistem pakar deteksi kerusakan perangkat keras (hardware) komputer di laboratorium berbasis Android. Journal of Information System Research (JOSH), 3(3).
-- Dzakwan, M. A., Subiyanto, S., Aprilianto, R. A., & Syah, M. N. (2024). Sistem diagnosis penyakit kerbau menggunakan algoritma forward chaining dan certainty factor. Elkomika, 12(1).
-- Ginanjar Laksana, T., Iskandar, A. R., & Ahmad, W. N. W. (2024). Perbandingan akurasi prediksi kerusakan CPU antara teknik certainty factor dan forward chaining. Jurnal Pekommas, 9(1), 109–119.
-- Nuraeni, F., Fitriani, L., & Yusuf, A. W. A. (2025). Implementasi forward chaining dan certainty factor pada aplikasi sistem pakar diagnosa penyakit kulit wajah. Jurnal Algoritma, 22(1), 947–958.
-- <tambahkan sumber medis yang dipakai untuk gejala dan aturan, mis. pedoman Kemenkes atau WHO tentang DBD, tifoid, dan diare>
+Seluruh data yang dipakai aplikasi berasal dari dataset di folder data/ pada repository ini, tanpa sumber eksternal:
+
+- data/gejala.csv: daftar 31 gejala dan kategorinya.
+- data/kondisi.csv: kondisi antara (K01-K09) dan level urgensi (U01-U03).
+- data/penyakit.csv: ringkasan, ciri khas, penanganan awal, hal yang dihindari, dan kapan ke fasilitas kesehatan untuk 5 penyakit.
+- data/aturan.csv: 68 aturan beserta CF pakar. Nilai CF adalah usulan awal penulis dan belum divalidasi pakar.
+- data/kasus_uji.csv: 60 kasus uji hasil simulasi, dipakai untuk menghitung akurasi.
+- data/tren_musiman.csv: pola kasus per bulan berupa data ilustrasi, bukan data surveilans resmi.
 
 Dokumentasi teknis
 
