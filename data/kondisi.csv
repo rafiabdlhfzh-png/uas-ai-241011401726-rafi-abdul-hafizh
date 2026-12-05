@@ -1,0 +1,13 @@
+﻿kode,nama
+K01,Sindrom pernapasan
+K02,Sindrom pencernaan
+K03,Tanda perdarahan
+K04,Demam tinggi akut
+K05,Demam ringan
+K06,Demam berkepanjangan
+K07,Dehidrasi
+K08,Nyeri sistemik
+K09,Tanda bahaya
+U01,Urgensi: darurat
+U02,Urgensi: perlu diperiksa
+U03,Urgensi: perawatan mandiri
