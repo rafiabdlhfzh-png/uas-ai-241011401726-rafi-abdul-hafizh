@@ -1,0 +1,32 @@
+﻿kode,nama,kategori
+G01,Demam tinggi mendadak (39°C ke atas),Demam & kondisi umum
+G02,Demam naik bertahap setiap hari,Demam & kondisi umum
+G03,"Demam ringan (37,5–38,5°C)",Demam & kondisi umum
+G04,Menggigil,Demam & kondisi umum
+G05,Lemas dan lesu berlebihan,Demam & kondisi umum
+G06,Nafsu makan menurun,Demam & kondisi umum
+G07,Demam sudah berlangsung 5 hari atau lebih,Demam & kondisi umum
+G08,Pilek atau hidung tersumbat,Pernapasan
+G09,Bersin-bersin,Pernapasan
+G10,Batuk,Pernapasan
+G11,Sakit tenggorokan,Pernapasan
+G12,Sesak napas,Pernapasan
+G13,Nyeri otot dan sendi,Nyeri tubuh
+G14,Sakit kepala hebat,Nyeri tubuh
+G15,Nyeri di belakang bola mata,Nyeri tubuh
+G16,Ruam atau bintik merah di kulit,Kulit & perdarahan
+G17,Mimisan atau gusi berdarah,Kulit & perdarahan
+G18,BAB hitam atau berdarah,Kulit & perdarahan
+G19,Mual,Pencernaan
+G20,Muntah,Pencernaan
+G21,Diare (BAB cair 3 kali atau lebih sehari),Pencernaan
+G22,Nyeri atau kram perut,Pencernaan
+G23,Perut kembung,Pencernaan
+G24,Lidah kotor berselaput,Pencernaan
+G25,Sembelit,Pencernaan
+G26,Muntah terus-menerus atau tidak bisa minum,Tanda bahaya
+G27,Nyeri perut hebat yang terus-menerus,Tanda bahaya
+G28,"Tangan-kaki dingin, pucat, atau gelisah",Tanda bahaya
+G29,Jarang buang air kecil atau mulut sangat kering,Tanda bahaya
+G30,Kejang atau penurunan kesadaran,Tanda bahaya
+G31,Demam mulai turun tetapi badan makin lemas,Tanda bahaya
