@@ -79,10 +79,8 @@ Dependensi (requirements.txt): streamlit >= 1.50 dan pandas >= 2.0. Altair untuk
 
 1. Clone repository ini:
    ```bash
-   git clone https://github.com/<username>/<nama-repository>.git
-   cd <nama-repository>
-   ```
-   Jika memakai berkas ZIP, ekstrak lalu buka terminal di folder hasil ekstrak.
+   git clone(https://github.com/rafiabdlhfzh-png/uas-ai-241011401726-rafi-abdul-hafizh)
+   
 2. (Opsional) Buat virtual environment:
    ```bash
    python -m venv venv
